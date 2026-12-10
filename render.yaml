@@ -24,7 +24,7 @@ services:
         value: "15"
       - key: REFRESH_TOKEN_EXPIRE_DAYS
         value: "7"
-      - key: CORS_ORIGINS # e.g. https://ping-me.vercel.app (comma-separated for several)
+      - key: CORS_ORIGINS # JSON list, e.g. ["https://chat-ping-me.vercel.app"]
         sync: false
       - key: AWS_ACCESS_KEY_ID
         sync: false
